@@ -1,4 +1,4 @@
-I. CSC 477 Final Project: Assignment 3 Extension
+I. VTK Data Visualization
 
 II. Abstract: Visualize multivariate data using parallel coordinates and principal component analysis (PCA), and visualize six data set using nine cluster methods, including k-means, affinity propagation, mean-shift, spectral clustering, ward hierarchical clustering, agglomerative clustering, DBSCAN, gaussian mixtures, and birch. 
 
